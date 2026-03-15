@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica;
+}
+
+body {
+  text-align: center;
+  padding: 2rem;
+  min-height: 100vh;
+  background-image: url(https://static.vecteezy.com/system/resources/previews/013/115/335/original/cartoon-maths-elements-background-education-logo-vector.jpg);
+  color: #02e715;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+/* FORM */
+
+#multiplication-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 320px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background: #96e3fa;
+  border-radius: 1rem;
+  color: #333;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  margin: 0 1rem;
+}
+
+.form-control label {
+  margin-bottom: 0.6rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.form-control input {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #333;
+  width: 70px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.form-control input:focus {
+  outline: none;
+  border-color: #2c5364;
+  box-shadow: 0 0 5px #203a43;
+}
+
+#multiplication-form input[type="submit"] {
+  padding: 0.6rem 1.2rem;
+  width: 200px;
+  color: #fff;
+  background: #5775fc;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#multiplication-form input[type="submit"]:hover {
+  background: #d80a0a;
+  transform: scale(1.05);
+}
+
+/* TABELA */
+
+#multiplication-table {
+  margin-top: 2rem;
+}
+
+#multiplication-operations {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 300px;
+  margin: 1rem auto;
+  padding: 2rem 1rem;
+  background: #f89f57;
+  color: #333;
+  border-radius: 1rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 200px;
+  border: 1px solid #ccc;
+  border-bottom: none;
+  padding: 0.5rem;
+  animation: fade 0.3s ease;
+  opacity: 0;
+  animation: fade 0.4s forwards;
+}
+
+.row:last-child {
+  border-bottom: 1px solid #ccc;
+}
+
+.result {
+  font-weight: bold;
+  color: #203a43;
+}
+
+/* animação */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  #multiplication-form {
+    flex-direction: column;
+    max-width: 250px;
+  }
+
+  .form-control {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .form-control input {
+    width: 90px;
+  }
+
+  #multiplication-form input[type="submit"] {
+    width: 100%;
+  }
+}
